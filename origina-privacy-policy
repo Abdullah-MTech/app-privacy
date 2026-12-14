@@ -1,0 +1,661 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Privacy Policy - ORIGINA</title>
+  <meta name="description" content="Read ORIGINA's Privacy Policy to understand how we collect, use, protect, and manage your personal information when using our e-commerce marketplace.">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, Roboto, "Segoe UI",
+        Arial, sans-serif;
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.75;
+      color: #333;
+      background: #fff;
+    }
+
+    h1, h2 {
+      color: #14263d;
+      line-height: 1.35;
+    }
+
+    h1 {
+      font-size: 30px;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-size: 20px;
+      margin-top: 32px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      margin: 12px 0;
+    }
+
+    ul {
+      padding-left: 25px;
+    }
+
+    li {
+      margin-bottom: 9px;
+    }
+
+    a {
+      color: #087f83;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    small {
+      color: #777;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #e5e7eb;
+      margin: 35px 0 20px;
+    }
+
+    .intro {
+      margin-top: 25px;
+    }
+
+    .footer-note {
+      font-size: 13px;
+      color: #777;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        margin: 24px auto;
+        padding: 0 16px;
+      }
+
+      h1 {
+        font-size: 25px;
+      }
+
+      h2 {
+        font-size: 19px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Privacy Policy for ORIGINA</h1>
+
+  <p>
+    <small>Effective Date: December 14, 2026</small>
+  </p>
+
+  <div class="intro">
+    <p>
+      This Privacy Policy applies to the ORIGINA mobile application
+      and associated services ("ORIGINA", "we", "our", or "us").
+    </p>
+
+    <p>
+      ORIGINA is an e-commerce and product discovery platform that
+      connects customers with products from manufacturers and
+      brands across multiple categories, including healthcare and
+      medical equipment, skincare and beauty, baby and infant care,
+      livestock and animal nutrition, beverages, electronics,
+      building and construction materials, packaging products,
+      and automotive maintenance.
+    </p>
+
+    <p>
+      Our platform may allow users to browse products, explore
+      manufacturers and brands, place retail orders, request
+      quotations, submit bulk purchase requests, and manage their
+      accounts and orders.
+    </p>
+
+    <p>
+      This Privacy Policy explains what information we collect,
+      how we use it, when it may be shared, and how we protect
+      your information when you use ORIGINA.
+      By accessing or using our services, you acknowledge the
+      practices described in this policy.
+    </p>
+  </div>
+
+  <h2>1. Information We Collect</h2>
+
+  <p>
+    Depending on how you use ORIGINA and which features are
+    available, we may collect the following categories of
+    information:
+  </p>
+
+  <ul>
+    <li>
+      <strong>Account Information:</strong>
+      Your name, email address, phone number, login credentials,
+      and other information provided when creating or managing
+      an account.
+    </li>
+
+    <li>
+      <strong>Profile and Address Information:</strong>
+      Billing addresses, shipping addresses, delivery details,
+      country, preferred currency, and other information
+      associated with your customer profile.
+    </li>
+
+    <li>
+      <strong>Order and Transaction Information:</strong>
+      Products purchased, order numbers, quantities, prices,
+      payment status, order history, shipping details, and
+      delivery or tracking information.
+    </li>
+
+    <li>
+      <strong>Quotation and Bulk Order Information:</strong>
+      Product requirements, requested quantities, business
+      information, destination details, procurement requirements,
+      and other information submitted when requesting quotations
+      or bulk purchases.
+    </li>
+
+    <li>
+      <strong>Product and Shopping Activity:</strong>
+      Products viewed, search queries, selected categories,
+      preferred brands, shopping cart contents, saved products,
+      and interactions with marketplace features.
+    </li>
+
+    <li>
+      <strong>Payment Information:</strong>
+      Payment-related details and transaction references
+      necessary to process and manage purchases. Payment
+      information may be processed by third-party payment
+      providers. We do not necessarily store complete payment
+      card details on our own systems.
+    </li>
+
+    <li>
+      <strong>Support and Communication Information:</strong>
+      Messages, inquiries, feedback, complaints, and information
+      provided when contacting our customer support or sales team.
+    </li>
+
+    <li>
+      <strong>Usage Information:</strong>
+      Information about how you access and interact with ORIGINA,
+      including feature usage, browsing activity, and application
+      performance.
+    </li>
+  </ul>
+
+  <h2>2. How We Use Your Information</h2>
+
+  <p>
+    We may use the information we collect for the following
+    purposes:
+  </p>
+
+  <ul>
+    <li>To create, maintain, and manage customer accounts.</li>
+
+    <li>
+      To provide access to product catalogs, categories,
+      manufacturers, and brand storefronts.
+    </li>
+
+    <li>
+      To process purchases, manage shopping carts, and
+      facilitate order fulfillment.
+    </li>
+
+    <li>
+      To process payments and maintain transaction records
+      through applicable payment services.
+    </li>
+
+    <li>
+      To receive, manage, and respond to quotation requests,
+      wholesale inquiries, and bulk order requests.
+    </li>
+
+    <li>
+      To coordinate product availability, delivery, shipping,
+      and order tracking.
+    </li>
+
+    <li>
+      To provide customer support and respond to inquiries
+      regarding products, orders, warranties, and eligible
+      after-sales services.
+    </li>
+
+    <li>
+      To personalize product discovery and improve search
+      results and shopping experiences.
+    </li>
+
+    <li>
+      To improve our platform, develop new features, and
+      monitor application performance.
+    </li>
+
+    <li>
+      To identify technical issues, prevent fraudulent
+      activities, and maintain platform security.
+    </li>
+
+    <li>
+      To comply with applicable legal, regulatory, and
+      contractual obligations.
+    </li>
+  </ul>
+
+  <h2>3. Orders, Quotations, and Marketplace Information</h2>
+
+  <p>
+    ORIGINA supports product purchases as well as quotation
+    and bulk procurement requests.
+  </p>
+
+  <p>
+    When you place an order, we may use your personal,
+    address, product, and transaction information to
+    process the purchase and coordinate delivery.
+  </p>
+
+  <p>
+    When you submit a quotation request or bulk order inquiry,
+    the information you provide may be shared with relevant
+    manufacturers, authorized distributors, suppliers,
+    or sales representatives where necessary to evaluate
+    your request, prepare a quotation, confirm availability,
+    or arrange fulfillment.
+  </p>
+
+  <p>
+    We aim to share only information reasonably necessary
+    for the relevant transaction or request.
+  </p>
+
+  <h2>4. Product, Manufacturer, and Brand Information</h2>
+
+  <p>
+    ORIGINA provides product information, manufacturer
+    profiles, brand details, product specifications,
+    availability, and other marketplace information.
+  </p>
+
+  <p>
+    When you interact with a particular product, brand,
+    or manufacturer, relevant information about your
+    inquiry or transaction may be shared with the applicable
+    business or service provider to support your request.
+  </p>
+
+  <p>
+    Your personal account information is not intended
+    to be publicly displayed through product listings
+    or brand storefronts.
+  </p>
+
+  <h2>5. Third-Party Services</h2>
+
+  <p>
+    We may use third-party service providers to operate,
+    maintain, and improve ORIGINA. These providers may
+    process certain information on our behalf in accordance
+    with their own privacy policies and applicable
+    data protection requirements.
+  </p>
+
+  <p>Such services may include:</p>
+
+  <ul>
+    <li>
+      <strong>Payment Providers:</strong>
+      Third-party payment processors responsible for
+      handling payment transactions and related services.
+    </li>
+
+    <li>
+      <strong>Cloud Hosting and Storage:</strong>
+      Infrastructure providers that support application
+      hosting, databases, and secure data storage.
+    </li>
+
+    <li>
+      <strong>Analytics Services:</strong>
+      Tools that help us understand platform usage,
+      user interactions, and application performance,
+      where enabled.
+    </li>
+
+    <li>
+      <strong>Crash Reporting and Diagnostics:</strong>
+      Services used to identify application errors,
+      crashes, and technical problems.
+    </li>
+
+    <li>
+      <strong>Delivery and Logistics Providers:</strong>
+      Third parties involved in shipping, delivery,
+      and order tracking, where applicable.
+    </li>
+  </ul>
+
+  <p>
+    The specific third-party services used may change
+    as our platform develops.
+  </p>
+
+  <h2>6. Data Sharing and Disclosure</h2>
+
+  <p>
+    We do not sell your personal information to third parties.
+    However, we may share information in the following
+    circumstances:
+  </p>
+
+  <ul>
+    <li>
+      <strong>Manufacturers and Suppliers:</strong>
+      When necessary to process product inquiries,
+      quotation requests, bulk orders, or purchases.
+    </li>
+
+    <li>
+      <strong>Payment Processors:</strong>
+      To facilitate payments, verify transactions,
+      and manage payment-related activities.
+    </li>
+
+    <li>
+      <strong>Delivery and Logistics Partners:</strong>
+      To arrange shipments, deliveries, and order tracking.
+    </li>
+
+    <li>
+      <strong>Service Providers:</strong>
+      With trusted providers who assist with hosting,
+      storage, analytics, maintenance, and platform operations.
+    </li>
+
+    <li>
+      <strong>Legal Requirements:</strong>
+      When disclosure is required by applicable laws,
+      regulations, court orders, or legal processes.
+    </li>
+
+    <li>
+      <strong>Security and Protection:</strong>
+      When necessary to prevent fraud, investigate misuse,
+      protect our users, or safeguard our legal rights.
+    </li>
+
+    <li>
+      <strong>With Your Consent:</strong>
+      When you explicitly authorize or request the sharing
+      of particular information.
+    </li>
+  </ul>
+
+  <h2>7. Data Security</h2>
+
+  <p>
+    We take reasonable technical and organizational
+    measures to protect your personal information against
+    unauthorized access, loss, misuse, alteration,
+    disclosure, or destruction.
+  </p>
+
+  <p>
+    These measures may include access controls,
+    authentication mechanisms, secure data storage,
+    and other appropriate security practices.
+  </p>
+
+  <p>
+    However, no electronic storage system or internet
+    transmission method can be guaranteed to be completely
+    secure. While we work to protect your information,
+    we cannot guarantee absolute security.
+  </p>
+
+  <h2>8. Data Retention</h2>
+
+  <p>
+    We retain personal information for as long as
+    reasonably necessary to provide our services,
+    manage customer accounts, fulfill orders, process
+    quotations, maintain transaction records, resolve
+    disputes, and meet applicable legal obligations.
+  </p>
+
+  <p>
+    When information is no longer required for these
+    purposes, we may delete it, anonymize it, or securely
+    dispose of it, subject to applicable legal and
+    operational requirements.
+  </p>
+
+  <h2>9. Your Privacy Rights</h2>
+
+  <p>
+    Depending on your location and applicable data
+    protection laws, you may have certain rights
+    regarding your personal information, including:
+  </p>
+
+  <ul>
+    <li>
+      The right to request access to personal information
+      we hold about you.
+    </li>
+
+    <li>
+      The right to request correction of inaccurate
+      or incomplete information.
+    </li>
+
+    <li>
+      The right to request deletion of your personal
+      information, subject to applicable legal requirements.
+    </li>
+
+    <li>
+      The right to withdraw consent where processing
+      is based on your consent.
+    </li>
+
+    <li>
+      The right to object to or restrict certain
+      processing activities where applicable.
+    </li>
+
+    <li>
+      The right to request information about how
+      your personal data is used or shared.
+    </li>
+  </ul>
+
+  <p>
+    To exercise these rights, you may contact us
+    using the contact information provided below.
+    We may need to verify your identity before
+    processing certain requests.
+  </p>
+
+  <h2>10. Account and Data Deletion Requests</h2>
+
+  <p>
+    If you wish to close your ORIGINA account or
+    request deletion of your personal information,
+    you may contact us through our designated support
+    or privacy contact.
+  </p>
+
+  <p>
+    We will review and process eligible requests
+    in accordance with applicable laws and our
+    data retention requirements.
+  </p>
+
+  <p>
+    Certain information relating to completed
+    transactions, financial records, legal obligations,
+    or unresolved disputes may need to be retained
+    where required or permitted by law.
+  </p>
+
+  <h2>11. Children's Privacy</h2>
+
+  <p>
+    ORIGINA is not intended for children under the
+    age of 13, and we do not knowingly collect
+    personal information from children under 13.
+  </p>
+
+  <p>
+    If we become aware that personal information
+    has been collected from a child under 13 without
+    appropriate authorization, we will take
+    reasonable steps to investigate and delete
+    that information where required.
+  </p>
+
+  <h2>12. International Data Transfers</h2>
+
+  <p>
+    ORIGINA may operate with customers, manufacturers,
+    suppliers, and service providers located in
+    different countries.
+  </p>
+
+  <p>
+    As a result, your information may be processed
+    or stored in countries other than your country
+    of residence.
+  </p>
+
+  <p>
+    Where applicable, we will take reasonable steps
+    to ensure that such transfers are handled in
+    accordance with relevant data protection laws
+    and appropriate safeguards.
+  </p>
+
+  <h2>13. Cookies and Similar Technologies</h2>
+
+  <p>
+    If you access ORIGINA through our website or
+    web-based services, we may use cookies and
+    similar technologies to support website
+    functionality, remember preferences, improve
+    performance, and understand how visitors
+    interact with our services.
+  </p>
+
+  <p>
+    You may be able to manage or disable cookies
+    through your browser settings. However, certain
+    website features may not function properly
+    if cookies are disabled.
+  </p>
+
+  <h2>14. Third-Party Websites and Services</h2>
+
+  <p>
+    ORIGINA may contain links to external websites,
+    manufacturer websites, payment services, or
+    other third-party platforms.
+  </p>
+
+  <p>
+    We do not control the privacy practices,
+    content, or security of these external services.
+    Any information you provide directly to them
+    will be subject to their respective privacy
+    policies and terms.
+  </p>
+
+  <p>
+    We encourage you to review the privacy policies
+    of third-party websites and services before
+    sharing personal information.
+  </p>
+
+  <h2>15. Changes to This Privacy Policy</h2>
+
+  <p>
+    We may update this Privacy Policy from time
+    to time to reflect changes in our services,
+    application features, business practices,
+    or applicable legal requirements.
+  </p>
+
+  <p>
+    Any updated version will be published on this
+    page with a revised effective date.
+    We encourage users to review this page
+    periodically to remain informed about
+    our privacy practices.
+  </p>
+
+  <h2>16. Contact Us</h2>
+
+  <p>
+    If you have any questions, concerns, requests,
+    or complaints regarding this Privacy Policy
+    or the handling of your personal information,
+    please contact the ORIGINA team:
+  </p>
+
+  <p>
+    <strong>Platform:</strong> ORIGINA
+  </p>
+
+  <p>
+    <strong>Email:</strong>
+    <a href="mailto:[PRIVACY_EMAIL]">
+      [PRIVACY_EMAIL]
+    </a>
+  </p>
+
+  <hr>
+
+  <p class="footer-note">
+    This Privacy Policy describes the intended privacy
+    practices of ORIGINA's mobile application and
+    associated services. Actual data collection,
+    processing, sharing, retention, and security
+    practices may depend on the features enabled
+    and third-party services integrated into the
+    platform.
+  </p>
+
+  <p class="footer-note">
+    This document is a general privacy policy draft
+    and should be reviewed against the application's
+    actual implementation and applicable data
+    protection laws before publication.
+  </p>
+
+</body>
+</html>
